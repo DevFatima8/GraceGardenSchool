@@ -9,11 +9,6 @@
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
-<<<<<<< HEAD
-=======
->>>>>>> 076e6772c1c37dfc63825954fb8b9172ee256dc9
-!.env.example
-
 
 # testing
 /coverage
@@ -35,7 +30,10 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files
+.env
+.env.*
+!.env.example
 
 # vercel
 .vercel
